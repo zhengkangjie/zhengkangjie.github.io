@@ -137,7 +137,7 @@ html.dark .tooltip{background:#e2e8f0;color:#0f172a}
 .portrait{width:240px;height:240px;border-radius:50%;object-fit:cover;border:6px solid var(--ring);box-shadow:0 0 0 1px var(--border),0 24px 48px -20px rgba(16,24,40,.35)}
 
 /* ---------- About ---------- */
-.prose{max-width:48rem;color:var(--muted);line-height:1.85}
+.prose{color:var(--muted);line-height:1.85}
 .prose strong,.prose em{color:var(--strong)}
 .prose+.grid-2{margin-top:2rem}
 .card-title{font-size:1rem;font-weight:650;color:var(--strong)}
