@@ -19,458 +19,310 @@
   } catch (e) {}
   })();
   </script>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="alternate" hreflang="en" href="../index.html" />
-  <link rel="stylesheet" href="../assets/site.css" />
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=20261201" />
+  <script src="../assets/site.js?v=20261201" defer></script>
   </head>
-  <body class="grid-bg bg-bg text-gray-800 selection:bg-blue-200 selection:text-gray-900">
+  <body>
   <a class="skip-link" href="#top">跳至正文</a>
-  <header class="sticky top-0 z-40">
-  <div class="mx-auto max-w-6xl px-4">
-  <nav class="site-nav mt-4 glass rounded-2xl border border-black/5 shadow-card" aria-label="主导航">
-  <div class="nav-bar flex items-center justify-between px-4 py-3">
-  <a href="#top" class="font-extrabold tracking-tight text-gray-900">郑康杰</a>
-  <div class="section-nav flex gap-6 text-sm">
-  <a href="#about" class="hover:text-accent">关于</a>
-  <a href="#research" class="hover:text-accent">研究</a>
-  <a href="#pubs" class="hover:text-accent">论文发表</a>
-  <a href="#service" class="hover:text-accent">服务</a>
-  <a href="#talks" class="hover:text-accent">报告</a>
-  <a href="#contact" class="hover:text-accent">联系</a>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></g></symbol>
+  </svg>
+  <header class="site-header">
+  <nav class="site-nav" aria-label="主导航">
+  <a href="#top" class="brand">郑康杰</a>
+  <div class="nav-links">
+  <a href="#about">关于</a>
+  <a href="#research">研究</a>
+  <a href="#pubs">论文发表</a>
+  <a href="#service">服务</a>
+  <a href="#talks">报告</a>
+  <a href="#contact">联系</a>
   </div>
-  <div class="flex items-center gap-2">
-  <a
-  href="../index.html"
-  lang="en"
-  hreflang="en"
-  class="inline-flex items-center rounded-full border border-black/10 px-2.5 py-1 text-xs sm:px-3 sm:py-1.5 sm:text-sm hover:border-accent/40 hover:text-accent"
-  aria-label="Switch to English page"
-  >
-  EN
-  </a>
-  <button
-  id="theme-toggle"
-  class="relative h-8 w-8 rounded-full border border-black/10 p-1.5 hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30"
-  aria-label="切换深色模式" title="切换深色模式" aria-pressed="false"
-  >
+  <div class="nav-actions">
+  <a href="../index.html" lang="en" hreflang="en" class="lang-switch" aria-label="Switch to English page">EN</a>
+  <button id="theme-toggle" type="button" aria-label="切换深色模式" title="切换深色模式" aria-pressed="false">
   <span class="sr-only">切换主题</span>
-  <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" class="icon h-4 w-4" fill="none"
-  viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-  <path stroke-linecap="round" stroke-linejoin="round"
-  d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.95 6.95-1.414-1.414M7.464 7.464 6.05 6.05m11.314 0-1.414 1.414M7.464 16.536 6.05 17.95M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/>
-  </svg>
-  <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" class="icon h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
-  <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 1 0 9.79 9.79z"/>
-  </svg>
+  <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.95 6.95-1.414-1.414M7.464 7.464 6.05 6.05m11.314 0-1.414 1.414M7.464 16.536 6.05 17.95M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/></svg>
+  <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 1 0 9.79 9.79z"/></svg>
   </button>
   </div>
-  </div>
   </nav>
-  </div>
   </header>
-  <section id="top" class="relative min-h-[70vh] flex items-center bg-white">
-  <div class="mx-auto max-w-6xl px-6 pt-10 pb-12 md:pb-0">
-  <div class="grid md:grid-cols-2 gap-10 items-center">
-  <div class="order-1 md:order-2 flex justify-center">
-  <img src="../zkj_photo.jpg" alt="郑康杰照片" width="320" height="320" decoding="async" fetchpriority="high" class="rounded-full aspect-square object-cover shadow-lg max-w-xs border border-black/10" />
-  </div>
-  <div class="order-2 md:order-1">
-  <h1 class="mt-2 text-3xl md:text-5xl font-extrabold leading-tight text-gray-900">
-  <span class="relative group inline-block focus:outline-none" tabindex="0">
-  郑康杰
-  <span
-  class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2
-  opacity-0 scale-95 transition
-  group-hover:opacity-100 group-hover:scale-100
-  group-focus-visible:opacity-100 group-focus-visible:scale-100 z-20">
-  <span class="block rounded-lg bg-black/80 text-white text-xs px-3 py-1 shadow-lg whitespace-nowrap">
-  欢迎来一起做一些有趣的事情！
-  </span>
-  <span class="absolute left-1/2 top-full -translate-x-1/2 w-2 h-2 bg-black/80 rotate-45"></span>
-  </span>
-  </span>
-  </h1>
-  <div class="mt-2 space-y-1">
 
-  <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm md:text-base text-gray-600">
-  <span class="font-semibold text-gray-900">博士后研究员</span>
-  <span class="text-gray-400">·</span>
+  <main>
+  <section id="top" class="section hero">
+  <div class="wrap hero-inner">
+  <div class="hero-text">
+  <h1><span class="name" tabindex="0">郑康杰 <span class="tooltip">欢迎来一起做一些有趣的事情！</span></span></h1>
+  <ul class="roles">
+  <li>
+  <strong>博士后研究员</strong>
+  <span class="sep" aria-hidden="true">·</span>
   <span>桑格研究所（Wellcome Sanger Institute）</span>
-  </div>
-  </div>
-
-  <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm md:text-base text-gray-600">
-  <span class="font-semibold text-gray-900">青年研究员</span>
-  <span class="text-gray-400">·</span>
-  <span>沃尔森学院（Wolfson College）, 剑桥大学</span>
-  </div>
-  <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-black/5 bg-black/5 px-3 py-1 text-xs shadow-sm whitespace-nowrap overflow-x-auto no-scrollbar max-w-full">
-  <span class="mono text-accent">AI for Biology</span>
-  <span class="mono text-gray-400">·</span>
-  <span class="mono text-indigo-600">Genomics</span>
-  <span class="mono text-gray-400">·</span>
-  <span class="mono text-sky-700">Biomolecules</span>
-  </div>
-  <p class="mt-5 text-gray-600">
-  我致力于构建可扩展的数据驱动型 AI 模型，让机器能够从海量生物组学数据中学习，破译生命的“语言”，并挖掘其中潜藏的生命系统新规律。
+  </li>
+  <li>
+  <strong>青年研究员</strong>
+  <span class="sep" aria-hidden="true">·</span>
+  <span>沃尔森学院（Wolfson College），剑桥大学</span>
+  </li>
+  </ul>
+  <p class="topics mono">
+  <span class="t-ai">AI for Biology</span>
+  <span class="dot" aria-hidden="true">·</span>
+  <span class="t-gen">Genomics</span>
+  <span class="dot" aria-hidden="true">·</span>
+  <span class="t-bio">Biomolecules</span>
   </p>
-  <div class="mt-7 flex flex-wrap gap-3">
-  <a href="#research" class="rounded-xl bg-accent/10 px-4 py-2 text-accent shadow-glow hover:bg-accent/20">查看研究</a>
-  <a href="#pubs" class="rounded-xl border border-black/10 px-4 py-2 hover:border-accent/40">论文发表</a>
-  </div>
-  <div class="mt-6 h-1 ux-underline w-full sm:w-80 md:w-96 lg:w-[28rem]"></div>
-  <div class="mt-4 flex gap-4 text-sm opacity-90">
-  <a class="hover:text-accent" href="https://scholar.google.com/citations?hl=en&user=n8kbAwQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-  <a class="hover:text-accent" href="https://github.com/zhengkangjie" target="_blank" rel="noopener">GitHub</a>
-  <a class="hover:text-accent" href="https://www.linkedin.com/in/kangjie-zheng-274990192/" target="_blank" rel="noopener">LinkedIn</a>
-  <a class="hover:text-accent" href="mailto:kangjie.zheng@gmail.com">邮箱</a>
+  <p class="lead">我致力于构建可扩展的数据驱动型 AI 模型，让机器能够从海量生物组学数据中学习，破译生命的“语言”，并挖掘其中潜藏的生命系统新规律。</p>
+  <div class="hero-links">
+  <a class="chip" href="https://scholar.google.com/citations?hl=en&user=n8kbAwQAAAAJ" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a>
+  <a class="chip" href="https://github.com/zhengkangjie" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+  <a class="chip" href="https://www.linkedin.com/in/kangjie-zheng-274990192/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+  <a class="chip" href="mailto:kangjie.zheng@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>邮箱</a>
   </div>
   </div>
-  </div>
+  <img class="portrait" src="../zkj_photo.jpg?v=20261201" alt="郑康杰照片" width="240" height="240" decoding="async" fetchpriority="high" />
   </div>
   </section>
-  <section id="about" class="py-20 bg-gray-50">
-  <div class="mx-auto max-w-6xl px-6">
-  <h2 class="text-2xl font-bold tracking-tight text-gray-900">关于我</h2>
-  <p class="mt-4 text-gray-600">
+
+  <section id="about" class="section">
+  <div class="wrap">
+  <div class="section-head">
+  <h2 class="section-title">关于我</h2>
+  </div>
+  <p class="prose">
   我目前在英国剑桥的 Wellcome Sanger Institute 从事博士后研究，与
-  <a href="https://lotfollahi.com/" target="_blank" rel="noopener" class="text-accent hover:underline">Dr. Mo Lotfollahi</a>
-  合作开发面向大规模生物组学数据的可扩展、可泛化基础模型，捕获基因表达的规律。自 2026 年 1 月起，我同时担任剑桥大学 Wolfson College 青年研究员。
-  我的研究聚焦于序列数据建模（蛋白质、基因组）与结构数据建模（3D 分子结构）两个部分，致力于实现跨生物模态的一体化理解。
-  博士期间，我主要研究面向分子建模的基础模型，相关成果构成博士论文 <em>《基于预训练模型的分子建模研究》</em> 的核心内容，并荣获 <strong>ACM 北京分会优秀博士学位论文奖</strong>。
+  <a href="https://lotfollahi.com/" target="_blank" rel="noopener">Dr. Mo Lotfollahi</a>
+  合作开发面向大规模生物组学数据的可扩展、可泛化基础模型，捕获基因表达的规律。自 2026 年 1 月起，我同时担任剑桥大学 Wolfson College 青年研究员。我的研究聚焦于序列数据建模（蛋白质、基因组）与结构数据建模（3D 分子结构）两个部分，致力于实现跨生物模态的一体化理解。博士期间，我主要研究面向分子建模的基础模型，相关成果构成博士论文<em>《基于预训练模型的分子建模研究》</em>的核心内容，并荣获 <strong>ACM 北京分会优秀博士学位论文奖</strong>。
   </p>
-  <div class="mt-8 grid md:grid-cols-2 gap-6">
-  <div class="card rounded-2xl border border-black/5 glass p-6 shadow-card">
-  <h3 class="font-semibold">学术经历</h3>
-  <ul class="mt-3 space-y-2 text-sm">
+  <div class="grid-2">
+  <div class="card">
+  <h3 class="card-title">学术经历</h3>
+  <ul class="timeline">
   <li>
-  <strong><a href="https://www.wolfson.cam.ac.uk/people/dr-kangjie-zheng" target="_blank" rel="noopener" class="hover:text-accent">
-  青年研究员
-  </a></strong>， Wolfson College, 剑桥大学
-  <span class="text-gray-600">(2026 年 1 月 – 至今)</span>
+  <div class="tl-head"><a class="tl-role" href="https://www.wolfson.cam.ac.uk/people/dr-kangjie-zheng" target="_blank" rel="noopener">青年研究员</a><span class="tl-date">2026 年 1 月 – 至今</span></div>
+  <div class="tl-org">Wolfson College，剑桥大学</div>
   </li>
   <li>
-  <strong>博士后研究员</strong>， Wellcome Sanger Institute
-  <span class="text-gray-600">(2025 年 9 月 – 至今)</span>
-  <div class="text-gray-600">导师： <a href="https://lotfollahi.com/" target="_blank" rel="noopener" class="hover:text-accent">
-  Dr. Mo Lotfollahi
-  </a>
-  </div>
+  <div class="tl-head"><span class="tl-role">博士后研究员</span><span class="tl-date">2025 年 9 月 – 至今</span></div>
+  <div class="tl-org">Wellcome Sanger Institute</div>
+  <div>导师：<a href="https://lotfollahi.com/" target="_blank" rel="noopener">Dr. Mo Lotfollahi</a></div>
   </li>
   <li>
-  <strong>计算机科学博士</strong>， 北京大学
-  <span class="text-gray-600">(2020 年 8 月 – 2025 年 6 月)</span>
-  <div class="text-gray-600">
-  导师：
-  <a href="https://cs.pku.edu.cn/info/1238/2063.htm" target="_blank" rel="noopener" class="hover:text-accent">
-  张铭教授
-  </a>
-  </div>
+  <div class="tl-head"><span class="tl-role">计算机科学博士</span><span class="tl-date">2020 年 8 月 – 2025 年 6 月</span></div>
+  <div class="tl-org">北京大学</div>
+  <div>导师：<a href="https://cs.pku.edu.cn/info/1238/2063.htm" target="_blank" rel="noopener">张铭教授</a></div>
   </li>
   <li>
-  <strong>计算机科学学士</strong>， 哈尔滨工业大学
-  <span class="text-gray-600">(2016 年 8 月 – 2020 年 6 月)</span>
-  <div class="text-gray-600">
-  毕业于哈工大英才学院，并荣获<strong>英才学院十佳毕业生</strong>。
-  </div>
+  <div class="tl-head"><span class="tl-role">计算机科学学士</span><span class="tl-date">2016 年 8 月 – 2020 年 6 月</span></div>
+  <div class="tl-org">哈尔滨工业大学</div>
+  <div>毕业于哈工大英才学院，并荣获<strong>英才学院十佳毕业生</strong>。</div>
   </li>
   </ul>
   </div>
-  <div class="card rounded-2xl border border-black/5 glass p-6 shadow-card">
-  <h3 class="font-semibold">业界经历</h3>
-  <ul class="mt-3 space-y-2 text-sm">
+  <div class="card">
+  <h3 class="card-title">业界经历</h3>
+  <ul class="timeline">
   <li>
-  <strong>研究实习生</strong>， 清华大学智能产业研究院
-  <span class="text-gray-600">(2022 年 8 月 – 2024 年 11 月)</span>
-  <div class="text-gray-600">
-  导师：
-  <a href="https://air.tsinghua.edu.cn/en/info/1046/1189.htm" target="_blank" rel="noopener" class="hover:text-accent">
-  马维英教授
-  </a>,
-  <a href="https://zhouh.github.io/" target="_blank" rel="noopener" class="hover:text-accent">
-  周浩教授
-  </a>
-  </div>
-  <div class="text-gray-600">
-  研究方向： 面向蛋白质与药物分子的 AI 建模
-  </div>
+  <div class="tl-head"><span class="tl-role">研究实习生</span><span class="tl-date">2022 年 8 月 – 2024 年 11 月</span></div>
+  <div class="tl-org">清华大学智能产业研究院</div>
+  <div>导师：<a href="https://air.tsinghua.edu.cn/en/info/1046/1189.htm" target="_blank" rel="noopener">马维英教授</a>、<a href="https://zhouh.github.io/" target="_blank" rel="noopener">周浩教授</a></div>
+  <div>研究方向：面向蛋白质与药物分子的 AI 建模</div>
   </li>
   <li>
-  <strong>研究实习生</strong>， 腾讯 AI Lab
-  <span class="text-gray-600">(2021 年 8 月 – 2022 年 8 月)</span>
-  <div class="text-gray-600">
-  导师：
-  <a href="https://longyuewang.com/" target="_blank" rel="noopener" class="hover:text-accent">
-  王龙跃博士
-  </a>,
-  <a href="https://tuzhaopeng.github.io/" target="_blank" rel="noopener" class="hover:text-accent">
-  涂兆鹏博士
-  </a>
-  </div>
-  <div class="text-gray-600">
-  研究方向： 非自回归文本生成
-  </div>
+  <div class="tl-head"><span class="tl-role">研究实习生</span><span class="tl-date">2021 年 8 月 – 2022 年 8 月</span></div>
+  <div class="tl-org">腾讯 AI Lab</div>
+  <div>导师：<a href="https://longyuewang.com/" target="_blank" rel="noopener">王龙跃博士</a>、<a href="https://tuzhaopeng.github.io/" target="_blank" rel="noopener">涂兆鹏博士</a></div>
+  <div>研究方向：非自回归文本生成</div>
   </li>
   <li>
-  <strong>研究实习生</strong>， 百度研究院
-  <span class="text-gray-600">(2019 年 8 月 – 2020 年 5 月)</span>
-  <div class="text-gray-600">
-  导师：
-  <a href="https://www.bimsa.cn/detail/MingmingSun.html" target="_blank" rel="noopener" class="hover:text-accent">
-  孙明明教授
-  </a>
-  <div class="text-gray-600">
-  研究方向： 信息抽取
-  </div>
-  </div>
+  <div class="tl-head"><span class="tl-role">研究实习生</span><span class="tl-date">2019 年 8 月 – 2020 年 5 月</span></div>
+  <div class="tl-org">百度研究院</div>
+  <div>导师：<a href="https://www.bimsa.cn/detail/MingmingSun.html" target="_blank" rel="noopener">孙明明教授</a></div>
+  <div>研究方向：信息抽取</div>
   </li>
   </ul>
   </div>
   </div>
   </div>
   </section>
-  <section id="research" class="py-20 bg-white">
-  <div class="mx-auto max-w-6xl px-6">
-  <h2 class="text-2xl font-bold tracking-tight text-gray-900">研究亮点</h2>
-  <p class="mt-3 text-sm text-gray-700">面向单细胞基因调控与统一分子建模的多尺度基础模型。</p>
-  <div class="mt-8 grid md:grid-cols-2 gap-6">
-  <article class="research-highlight card block rounded-2xl border border-black/5 glass p-6 shadow-card">
-  <span class="highlight-topline">最新研究</span>
-  <h3 class="text-lg font-semibold">单细胞基因调控模型（MUSS）</h3>
-  <p class="mt-2 text-sm text-gray-600">整合 DNA 序列、单细胞染色质可及性和基因表达，在多个尺度上建模单细胞基因调控。</p>
-  <div class="mt-3 text-xs mono text-gray-500">NeurIPS 2026 <button type="button" class="highlight-action hover:underline" data-dialog="muss-dialog" aria-haspopup="dialog" aria-controls="muss-dialog">摘要 ↗</button></div>
-  <p class="mt-2 text-xs flex flex-wrap gap-3"><a class="text-gray-500 hover:text-accent" href="https://arxiv.org/pdf/2611.08086" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://github.com/Lotfollahi-lab/MUSS_neurips26" target="_blank" rel="noopener">代码</a></p>
+
+  <section id="research" class="section">
+  <div class="wrap">
+  <div class="section-head">
+  <h2 class="section-title">研究亮点</h2>
+  <p class="section-sub">面向单细胞基因调控与统一分子建模的多尺度基础模型。</p>
+  </div>
+  <div class="grid-2">
+  <article class="card highlight">
+  <span class="eyebrow">最新研究</span>
+  <h3>单细胞基因调控模型（MUSS）</h3>
+  <p>整合 DNA 序列、单细胞染色质可及性和基因表达，在多个尺度上建模单细胞基因调控。</p>
+  <div class="highlight-foot">
+  <span class="venue-tag">NeurIPS 2026</span>
+  <span class="links"><button type="button" class="abstract-link" data-dialog="muss-dialog" aria-haspopup="dialog" aria-controls="muss-dialog" aria-label="查看摘要：MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation">摘要</button><a href="https://arxiv.org/pdf/2611.08086" target="_blank" rel="noopener">PDF</a><a href="https://github.com/Lotfollahi-lab/MUSS_neurips26" target="_blank" rel="noopener">代码</a></span>
+  </div>
   </article>
-  <a
-  href="https://openreview.net/forum?id=283cGgWfM2"
-  target="_blank"
-  rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-6 shadow-card no-underline focus:outline-none focus:ring-2 focus:ring-accent/30 hover:border-accent/40"
-  aria-label="Open ESM-AA on OpenReview"
-  >
-  <span class="highlight-topline">代表研究</span>
-  <h3 class="text-lg font-semibold clamp-2">全原子蛋白语言模型 (ESM-AA)</h3>
-  <p class="mt-2 text-sm text-gray-600">
-  理解多尺度分子数据（如药物分子与蛋白质大分子），在蛋白质-分子联合建模任务上达到优异效果。
-  </p>
-  <div class="mt-3 text-xs mono text-gray-500">ICML 2024</div>
-  </a>
+  <article class="card highlight">
+  <span class="eyebrow">代表研究</span>
+  <h3>全原子蛋白语言模型（ESM-AA）</h3>
+  <p>理解多尺度分子数据（如药物分子与蛋白质大分子），在蛋白质-分子联合建模任务上达到优异效果。</p>
+  <div class="highlight-foot">
+  <span class="venue-tag">ICML 2024</span>
+  <span class="links"><button type="button" class="abstract-link" data-dialog="esm-aa-dialog" aria-haspopup="dialog" aria-controls="esm-aa-dialog" aria-label="查看摘要：ESM All-Atom: Multi-Scale Protein Language Model for Unified Molecular Modeling">摘要</button><a href="https://openreview.net/pdf?id=283cGgWfM2" target="_blank" rel="noopener">PDF</a><a href="https://openreview.net/forum?id=283cGgWfM2" target="_blank" rel="noopener">OpenReview</a><a href="https://github.com/zhengkangjie/ESM-AA" target="_blank" rel="noopener">代码</a></span>
+  </div>
+  </article>
   </div>
   </div>
   </section>
-  <section id="pubs" class="py-20 bg-gray-50">
-  <div class="mx-auto max-w-6xl px-6">
-  <h2 class="text-2xl font-bold tracking-tight text-gray-900">代表性论文</h2>
-  <div class="mt-2 text-xs text-gray-500">
-  * 表示共同一作 · 完整论文列表见
-  <a class="text-accent hover:underline"
-  href="https://scholar.google.com/citations?hl=en&user=n8kbAwQAAAAJ"
-  target="_blank" rel="noopener noreferrer">
-  Google Scholar
-  </a>。
-  </div>
-  <h3 class="mt-6 font-semibold">科学智能</h3>
-  <ol class="mt-3 space-y-4 text-sm list-decimal pl-6 marker:text-gray-400">
-  <li id="paper-muss">
-  <span class="font-semibold">MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation.</span> NeurIPS 2026.
-  <div class="text-gray-700"><u>Kangjie Zheng</u><sup>*</sup>, Amirhossein Vahidi<sup>*</sup>, Liying Jin<sup>*</sup>, Joseph Clarke, Vijaya Baskar MS, Connor Rogerson, Mengji Zhang, Muzlifah Haniffa, Anshul Kundaje, Mohammad Lotfollahi.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="muss-dialog" aria-haspopup="dialog" aria-controls="muss-dialog" aria-label="查看摘要：MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation">摘要</button><a class="text-gray-500 hover:text-accent" href="https://arxiv.org/pdf/2611.08086" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://github.com/Lotfollahi-lab/MUSS_neurips26" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  <li id="paper-crossmol" class="new-publication">
-  <span class="font-semibold">CrossMol: cross-modal mask-predict pre-training for 3D molecular data.</span> <span class="publication-venue">Bioinformatics · 2026.</span>
-  <div class="text-gray-700"><u>Kangjie Zheng</u>, Junwei Yang, Siyu Long, Wei Ju, Wei-Ying Ma, Hao Zhou, Ming Zhang.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="crossmol-dialog" aria-haspopup="dialog" aria-controls="crossmol-dialog" aria-label="查看摘要：CrossMol: cross-modal mask-predict pre-training for 3D molecular data">摘要</button><a class="text-gray-500 hover:text-accent" href="https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag702/8832240" target="_blank" rel="noopener">期刊原文</a><a class="text-gray-500 hover:text-accent" href="https://github.com/zhengkangjie/crossmol" target="_blank" rel="noopener">代码</a></div>
-  </li>
 
-  <li id="paper-esm-aa">
-  <span class="font-semibold">ESM All-Atom: Multi-Scale Protein Language Model for Unified Molecular Modeling.</span> ICML 2024.
-  <div class="text-gray-700"><u>Kangjie Zheng</u><sup>*</sup>, Siyu Long<sup>*</sup>, Tianyu Lu, Junwei Yang, Xinyu Dai, Ming Zhang, Zaiqing Nie, Wei-Ying Ma, Hao Zhou.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="esm-aa-dialog" aria-haspopup="dialog" aria-controls="esm-aa-dialog" aria-label="查看摘要：ESM All-Atom: Multi-Scale Protein Language Model for Unified Molecular Modeling">摘要</button><a class="text-gray-500 hover:text-accent" href="https://openreview.net/pdf?id=283cGgWfM2" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://openreview.net/forum?id=283cGgWfM2" target="_blank" rel="noopener">OpenReview</a><a class="text-gray-500 hover:text-accent" href="https://github.com/zhengkangjie/ESM-AA" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  <li id="paper-smi-editor">
-  <span class="font-semibold">SMI-Editor: Edit-based SMILES Language Model with Fragment-level Supervision.</span> ICLR 2025.
-  <div class="text-gray-700"><u>Kangjie Zheng</u>, Siyue Liang, Junwei Yang, Bin Feng, Zequn Liu, Wei Ju, Zhiping Xiao, Ming Zhang.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="smi-editor-dialog" aria-haspopup="dialog" aria-controls="smi-editor-dialog" aria-label="查看摘要：SMI-Editor: Edit-based SMILES Language Model with Fragment-level Supervision">摘要</button><a class="text-gray-500 hover:text-accent" href="https://openreview.net/pdf?id=M29nUGozPa" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://openreview.net/forum?id=M29nUGozPa" target="_blank" rel="noopener">OpenReview</a><a class="text-gray-500 hover:text-accent" href="https://github.com/zhengkangjie/smi-editor" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  <li id="paper-mol-ae">
-  <span class="font-semibold">Mol-AE: Auto-Encoder Based Molecular Representation Learning With 3D Cloze Test Objective.</span> ICML 2024.
-  <div class="text-gray-700">Junwei Yang<sup>*</sup>, <u>Kangjie Zheng</u><sup>*</sup>, Siyu Long, Zaiqing Nie, Ming Zhang, Xinyu Dai, Wei-Ying Ma, Hao Zhou.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="mol-ae-dialog" aria-haspopup="dialog" aria-controls="mol-ae-dialog" aria-label="查看摘要：Mol-AE: Auto-Encoder Based Molecular Representation Learning With 3D Cloze Test Objective">摘要</button><a class="text-gray-500 hover:text-accent" href="https://openreview.net/pdf?id=inEuvSg0y1" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://openreview.net/forum?id=inEuvSg0y1" target="_blank" rel="noopener">OpenReview</a><a class="text-gray-500 hover:text-accent" href="https://github.com/yjwtheonly/MolAE" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  </ol>
-  <h3 class="mt-8 font-semibold">语言建模</h3>
-  <ol class="mt-3 space-y-4 text-sm list-decimal pl-6 marker:text-gray-400">
-  <li id="paper-exlm">
-  <span class="font-semibold">ExLM: Rethinking the Impact of <code>[MASK]</code> Tokens in Masked Language Models.</span> ICML 2025.
-  <div class="text-gray-700"><u>Kangjie Zheng</u>, Junwei Yang, Siyue Liang, Bin Feng, Zequn Liu, Wei Ju, Zhiping Xiao, Ming Zhang.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="exlm-dialog" aria-haspopup="dialog" aria-controls="exlm-dialog" aria-label="查看摘要：ExLM: Rethinking the Impact of [MASK] Tokens in Masked Language Models">摘要</button><a class="text-gray-500 hover:text-accent" href="https://arxiv.org/pdf/2501.13397.pdf" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://openreview.net/forum?id=IYOPfJwduh" target="_blank" rel="noopener">OpenReview</a><a class="text-gray-500 hover:text-accent" href="https://github.com/zhengkangjie/ExLM" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  <li id="paper-dual-levt">
-  <span class="font-semibold">Towards a Unified Training for Levenshtein Transformer.</span> ICASSP 2023.
-  <div class="text-gray-700"><u>Kangjie Zheng</u>, Longyue Wang, Zhihao Wang, Binqi Chen, Ming Zhang, Zhaopeng Tu.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="dual-levt-dialog" aria-haspopup="dialog" aria-controls="dual-levt-dialog" aria-label="查看摘要：Towards a Unified Training for Levenshtein Transformer">摘要</button><a class="text-gray-500 hover:text-accent" href="https://ieeexplore.ieee.org/abstract/document/10094646" target="_blank" rel="noopener">出版页面</a><a class="text-gray-500 hover:text-accent" href="https://github.com/zhengkangjie/fairseq-dual-loss" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  <li id="paper-dat-lenc">
-  <span class="font-semibold">A Decoding Algorithm for Length-Control Summarization Based on Directed Acyclic Transformers.</span> EMNLP Findings 2024.
-  <div class="text-gray-700">Chenyang Huang, Hao Zhou, Cameron Jen, <u>Kangjie Zheng</u>, Osmar Zaiane, Lili Mou.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="dat-lenc-dialog" aria-haspopup="dialog" aria-controls="dat-lenc-dialog" aria-label="查看摘要：A Decoding Algorithm for Length-Control Summarization Based on Directed Acyclic Transformers">摘要</button><a class="text-gray-500 hover:text-accent" href="https://aclanthology.org/2024.findings-emnlp.677.pdf" target="_blank" rel="noopener">PDF</a><a class="text-gray-500 hover:text-accent" href="https://github.com/MANGA-UOFA/DAT-LenC" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  <li id="paper-glevt">
-  <span class="font-semibold">Gloss Matters: Unlocking the Potential of Non-Autoregressive Sign Language Translation.</span> ACM MM 2025.
-  <div class="text-gray-700">Zhihao Wang, Shiyu Liu, Zhiwei He, <u>Kangjie Zheng</u>, Liangying Shao, Junfeng Yao, Jinsong Su.</div>
-  <div class="mt-1"><button type="button" class="abstract-link text-accent hover:underline" data-dialog="glevt-dialog" aria-haspopup="dialog" aria-controls="glevt-dialog" aria-label="查看摘要：Gloss Matters: Unlocking the Potential of Non-Autoregressive Sign Language Translation">摘要</button><a class="text-gray-500 hover:text-accent" href="https://dl.acm.org/doi/abs/10.1145/3746027.3755319" target="_blank" rel="noopener">出版页面</a><a class="text-gray-500 hover:text-accent" href="https://github.com/XMUDeepLIT/GLevT" target="_blank" rel="noopener">代码</a></div>
-  </li>
-  </ol>
+  <section id="pubs" class="section">
+  <div class="wrap">
+  <div class="section-head">
+  <h2 class="section-title">代表性论文</h2>
+  <p class="section-sub">* 表示共同一作 · 完整论文列表见 <a href="https://scholar.google.com/citations?hl=en&user=n8kbAwQAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>。</p>
   </div>
-  </section>
-
-  <section id="contrib" class="py-20 bg-white">
-  <div class="mx-auto max-w-6xl px-6">
-  <h2 class="text-2xl font-bold tracking-tight text-gray-900">学术服务与报告</h2>
-  <div class="mt-8 grid md:grid-cols-2 gap-8 items-start">
+  <div class="pub-group">
+  <h3 class="group-title">科学智能</h3>
+  <ol class="pub-list">
+  <li id="paper-muss" class="pub">
+  <div class="pub-venue"><b>NeurIPS</b> 2026</div>
   <div>
-  <div id="service" class="anchor-offset"></div>
-  <h3 class="text-lg font-semibold text-gray-900">学术服务</h3>
-  <div class="mt-4 card rounded-2xl border border-black/5 glass p-6 shadow-card">
-  <h4 class="font-semibold">程序委员会 / 审稿</h4>
-  <ul class="mt-3 space-y-2 text-sm">
-  <li class="flex items-start gap-2"><span class="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-accent"></span>
-  <span>Conference on Neural Information Processing Systems (<span class="mono">NeurIPS’25</span>) — 审稿人</span>
+  <p class="pub-title">MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation</p>
+  <p class="pub-authors"><u>Kangjie Zheng</u><sup>*</sup>, Amirhossein Vahidi<sup>*</sup>, Liying Jin<sup>*</sup>, Joseph Clarke, Vijaya Baskar MS, Connor Rogerson, Mengji Zhang, Muzlifah Haniffa, Anshul Kundaje, Mohammad Lotfollahi.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="muss-dialog" aria-haspopup="dialog" aria-controls="muss-dialog" aria-label="查看摘要：MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation">摘要</button><a href="https://arxiv.org/pdf/2611.08086" target="_blank" rel="noopener">PDF</a><a href="https://github.com/Lotfollahi-lab/MUSS_neurips26" target="_blank" rel="noopener">代码</a></p>
+  </div>
   </li>
-  <li class="flex items-start gap-2"><span class="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-accent"></span>
-  <span>International Conference on Learning Representations (<span class="mono">ICLR’24, ’25</span>) — 审稿人</span>
+  <li id="paper-crossmol" class="pub">
+  <div class="pub-venue"><b>Bioinformatics</b> 2026</div>
+  <div>
+  <p class="pub-title">CrossMol: cross-modal mask-predict pre-training for 3D molecular data</p>
+  <p class="pub-authors"><u>Kangjie Zheng</u>, Junwei Yang, Siyu Long, Wei Ju, Wei-Ying Ma, Hao Zhou, Ming Zhang.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="crossmol-dialog" aria-haspopup="dialog" aria-controls="crossmol-dialog" aria-label="查看摘要：CrossMol: cross-modal mask-predict pre-training for 3D molecular data">摘要</button><a href="https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag702/8832240" target="_blank" rel="noopener">期刊原文</a><a href="https://github.com/zhengkangjie/crossmol" target="_blank" rel="noopener">代码</a></p>
+  </div>
   </li>
-  <li class="flex items-start gap-2"><span class="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-accent"></span>
-  <span>International Conference on Machine Learning (<span class="mono">ICML’24, ’25</span>) — 审稿人</span>
+  <li id="paper-esm-aa" class="pub">
+  <div class="pub-venue"><b>ICML</b> 2024</div>
+  <div>
+  <p class="pub-title">ESM All-Atom: Multi-Scale Protein Language Model for Unified Molecular Modeling</p>
+  <p class="pub-authors"><u>Kangjie Zheng</u><sup>*</sup>, Siyu Long<sup>*</sup>, Tianyu Lu, Junwei Yang, Xinyu Dai, Ming Zhang, Zaiqing Nie, Wei-Ying Ma, Hao Zhou.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="esm-aa-dialog" aria-haspopup="dialog" aria-controls="esm-aa-dialog" aria-label="查看摘要：ESM All-Atom: Multi-Scale Protein Language Model for Unified Molecular Modeling">摘要</button><a href="https://openreview.net/pdf?id=283cGgWfM2" target="_blank" rel="noopener">PDF</a><a href="https://openreview.net/forum?id=283cGgWfM2" target="_blank" rel="noopener">OpenReview</a><a href="https://github.com/zhengkangjie/ESM-AA" target="_blank" rel="noopener">代码</a></p>
+  </div>
   </li>
-  <li class="flex items-start gap-2"><span class="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-accent"></span>
-  <span>AAAI Conference on Artificial Intelligence (<span class="mono">AAAI’25</span>) — 审稿人</span>
+  <li id="paper-smi-editor" class="pub">
+  <div class="pub-venue"><b>ICLR</b> 2025</div>
+  <div>
+  <p class="pub-title">SMI-Editor: Edit-based SMILES Language Model with Fragment-level Supervision</p>
+  <p class="pub-authors"><u>Kangjie Zheng</u>, Siyue Liang, Junwei Yang, Bin Feng, Zequn Liu, Wei Ju, Zhiping Xiao, Ming Zhang.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="smi-editor-dialog" aria-haspopup="dialog" aria-controls="smi-editor-dialog" aria-label="查看摘要：SMI-Editor: Edit-based SMILES Language Model with Fragment-level Supervision">摘要</button><a href="https://openreview.net/pdf?id=M29nUGozPa" target="_blank" rel="noopener">PDF</a><a href="https://openreview.net/forum?id=M29nUGozPa" target="_blank" rel="noopener">OpenReview</a><a href="https://github.com/zhengkangjie/smi-editor" target="_blank" rel="noopener">代码</a></p>
+  </div>
   </li>
-  <li class="flex items-start gap-2"><span class="mt-1 inline-block h-1.5 w-1.5 rounded-full bg-accent"></span>
-  <span>ACL Rolling Review (<span class="mono">ACL ARR</span>) — 审稿人</span>
+  <li id="paper-mol-ae" class="pub">
+  <div class="pub-venue"><b>ICML</b> 2024</div>
+  <div>
+  <p class="pub-title">Mol-AE: Auto-Encoder Based Molecular Representation Learning With 3D Cloze Test Objective</p>
+  <p class="pub-authors">Junwei Yang<sup>*</sup>, <u>Kangjie Zheng</u><sup>*</sup>, Siyu Long, Zaiqing Nie, Ming Zhang, Xinyu Dai, Wei-Ying Ma, Hao Zhou.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="mol-ae-dialog" aria-haspopup="dialog" aria-controls="mol-ae-dialog" aria-label="查看摘要：Mol-AE: Auto-Encoder Based Molecular Representation Learning With 3D Cloze Test Objective">摘要</button><a href="https://openreview.net/pdf?id=inEuvSg0y1" target="_blank" rel="noopener">PDF</a><a href="https://openreview.net/forum?id=inEuvSg0y1" target="_blank" rel="noopener">OpenReview</a><a href="https://github.com/yjwtheonly/MolAE" target="_blank" rel="noopener">代码</a></p>
+  </div>
   </li>
+  </ol>
+  </div>
+  <div class="pub-group">
+  <h3 class="group-title">语言建模</h3>
+  <ol class="pub-list">
+  <li id="paper-exlm" class="pub">
+  <div class="pub-venue"><b>ICML</b> 2025</div>
+  <div>
+  <p class="pub-title">ExLM: Rethinking the Impact of <code>[MASK]</code> Tokens in Masked Language Models</p>
+  <p class="pub-authors"><u>Kangjie Zheng</u>, Junwei Yang, Siyue Liang, Bin Feng, Zequn Liu, Wei Ju, Zhiping Xiao, Ming Zhang.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="exlm-dialog" aria-haspopup="dialog" aria-controls="exlm-dialog" aria-label="查看摘要：ExLM: Rethinking the Impact of [MASK] Tokens in Masked Language Models">摘要</button><a href="https://arxiv.org/pdf/2501.13397.pdf" target="_blank" rel="noopener">PDF</a><a href="https://openreview.net/forum?id=IYOPfJwduh" target="_blank" rel="noopener">OpenReview</a><a href="https://github.com/zhengkangjie/ExLM" target="_blank" rel="noopener">代码</a></p>
+  </div>
+  </li>
+  <li id="paper-dual-levt" class="pub">
+  <div class="pub-venue"><b>ICASSP</b> 2023</div>
+  <div>
+  <p class="pub-title">Towards a Unified Training for Levenshtein Transformer</p>
+  <p class="pub-authors"><u>Kangjie Zheng</u>, Longyue Wang, Zhihao Wang, Binqi Chen, Ming Zhang, Zhaopeng Tu.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="dual-levt-dialog" aria-haspopup="dialog" aria-controls="dual-levt-dialog" aria-label="查看摘要：Towards a Unified Training for Levenshtein Transformer">摘要</button><a href="https://ieeexplore.ieee.org/abstract/document/10094646" target="_blank" rel="noopener">出版页面</a><a href="https://github.com/zhengkangjie/fairseq-dual-loss" target="_blank" rel="noopener">代码</a></p>
+  </div>
+  </li>
+  <li id="paper-dat-lenc" class="pub">
+  <div class="pub-venue"><b>EMNLP Findings</b> 2024</div>
+  <div>
+  <p class="pub-title">A Decoding Algorithm for Length-Control Summarization Based on Directed Acyclic Transformers</p>
+  <p class="pub-authors">Chenyang Huang, Hao Zhou, Cameron Jen, <u>Kangjie Zheng</u>, Osmar Zaiane, Lili Mou.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="dat-lenc-dialog" aria-haspopup="dialog" aria-controls="dat-lenc-dialog" aria-label="查看摘要：A Decoding Algorithm for Length-Control Summarization Based on Directed Acyclic Transformers">摘要</button><a href="https://aclanthology.org/2024.findings-emnlp.677.pdf" target="_blank" rel="noopener">PDF</a><a href="https://github.com/MANGA-UOFA/DAT-LenC" target="_blank" rel="noopener">代码</a></p>
+  </div>
+  </li>
+  <li id="paper-glevt" class="pub">
+  <div class="pub-venue"><b>ACM MM</b> 2025</div>
+  <div>
+  <p class="pub-title">Gloss Matters: Unlocking the Potential of Non-Autoregressive Sign Language Translation</p>
+  <p class="pub-authors">Zhihao Wang, Shiyu Liu, Zhiwei He, <u>Kangjie Zheng</u>, Liangying Shao, Junfeng Yao, Jinsong Su.</p>
+  <p class="links"><button type="button" class="abstract-link" data-dialog="glevt-dialog" aria-haspopup="dialog" aria-controls="glevt-dialog" aria-label="查看摘要：Gloss Matters: Unlocking the Potential of Non-Autoregressive Sign Language Translation">摘要</button><a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755319" target="_blank" rel="noopener">出版页面</a><a href="https://github.com/XMUDeepLIT/GLevT" target="_blank" rel="noopener">代码</a></p>
+  </div>
+  </li>
+  </ol>
+  </div>
+  </div>
+  </section>
+
+  <section id="contrib" class="section">
+  <div class="wrap">
+  <div class="section-head">
+  <h2 class="section-title">学术服务与报告</h2>
+  </div>
+  <div class="contrib-grid">
+  <div id="service">
+  <h3 class="sub-title">学术服务</h3>
+  <div class="card">
+  <h4 class="card-label">审稿人</h4>
+  <ul class="service-list">
+  <li><span class="abbr">NeurIPS</span><span class="full">Conference on Neural Information Processing Systems</span></li>
+  <li><span class="abbr">ICLR</span><span class="full">International Conference on Learning Representations</span></li>
+  <li><span class="abbr">ICML</span><span class="full">International Conference on Machine Learning</span></li>
+  <li><span class="abbr">AAAI</span><span class="full">AAAI Conference on Artificial Intelligence</span></li>
+  <li><span class="abbr">ACL ARR</span><span class="full">ACL Rolling Review</span></li>
   </ul>
   </div>
   </div>
-  <div>
-  <div id="talks" class="anchor-offset"></div>
-  <h3 class="text-lg font-semibold text-gray-900">报告与展示</h3>
-  <div class="mt-4 grid md:grid-cols-1 gap-6 text-sm">
-  <div class="grid sm:grid-cols-3 gap-6">
-  <a
-  href="https://iclr.cc/virtual/2025/poster/29960"
-  target="_blank" rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-4 shadow-card no-underline hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30 min-h-[8rem] flex flex-col justify-between"
-  aria-label="SMI-Editor at ICLR 2025"
-  >
-  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wide text-gray-500">
-  <span class="mono">2025</span><span>·</span><span class="mono">ICLR</span>
-  <span class="inline-flex items-center rounded-full border border-black/10 bg-black/5 px-1.5 py-[1px] text-[9px] leading-4 normal-case">海报</span>
-  </div>
-  <div class="mt-0.5 font-semibold leading-tight text-gray-900 clamp-2">SMI-Editor</div>
-  <div class="mt-1 text-[11px] text-gray-500">新加坡</div>
-  </a>
-  <a
-  href="https://icml.cc/virtual/2024/poster/35119"
-  target="_blank" rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-4 shadow-card no-underline hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30 min-h-[8rem] flex flex-col justify-between"
-  aria-label="ESM All-Atom at ICML 2024"
-  >
-  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wide text-gray-500">
-  <span class="mono">2024</span><span>·</span><span class="mono">ICML</span>
-  <span class="inline-flex items-center rounded-full border border-black/10 bg-black/5 px-1.5 py-[1px] text-[9px] leading-4 normal-case">海报</span>
-  </div>
-  <div class="mt-0.5 font-semibold leading-tight text-gray-900 clamp-2">ESM-AA</div>
-  <div class="mt-1 text-[11px] text-gray-500">奥地利维也纳</div>
-  </a>
-  <a
-  href="https://icml.cc/virtual/2024/poster/33340"
-  target="_blank" rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-4 shadow-card no-underline hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30 min-h-[8rem] flex flex-col justify-between"
-  aria-label="Mol-AE at ICML 2024"
-  >
-  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wide text-gray-500">
-  <span class="mono">2024</span><span>·</span><span class="mono">ICML</span>
-  <span class="inline-flex items-center rounded-full border border-black/10 bg-black/5 px-1.5 py-[1px] text-[9px] leading-4 normal-case">海报</span>
-  </div>
-  <div class="mt-0.5 font-semibold leading-tight text-gray-900 clamp-2">Mol-AE</div>
-  <div class="mt-1 text-[11px] text-gray-500">奥地利维也纳</div>
-  </a>
+  <div id="talks">
+  <h3 class="sub-title">报告与展示</h3>
+  <ul class="card talk-list">
+  <li><a class="talk" href="https://iclr.cc/virtual/2025/poster/29960" target="_blank" rel="noopener"><span class="talk-year">2025</span><span><span class="talk-title">SMI-Editor</span><span class="talk-meta">ICLR · 海报 · 新加坡</span></span><span class="talk-arrow" aria-hidden="true">↗</span></a></li>
+  <li><a class="talk" href="https://icml.cc/virtual/2024/poster/35119" target="_blank" rel="noopener"><span class="talk-year">2024</span><span><span class="talk-title">ESM-AA</span><span class="talk-meta">ICML · 海报 · 奥地利维也纳</span></span><span class="talk-arrow" aria-hidden="true">↗</span></a></li>
+  <li><a class="talk" href="https://icml.cc/virtual/2024/poster/33340" target="_blank" rel="noopener"><span class="talk-year">2024</span><span><span class="talk-title">Mol-AE</span><span class="talk-meta">ICML · 海报 · 奥地利维也纳</span></span><span class="talk-arrow" aria-hidden="true">↗</span></a></li>
+  <li><a class="talk" href="https://drive.google.com/file/d/1IflTt-KYD1Wb9HyLfFBHmAqxqeIx_ni9/view?usp=sharing" target="_blank" rel="noopener"><span class="talk-year">2023</span><span><span class="talk-title">Dual-LevT</span><span class="talk-meta">ICASSP · 海报 · 希腊罗得岛</span></span><span class="talk-arrow" aria-hidden="true">↗</span></a></li>
+  </ul>
   </div>
   </div>
-  <div class="sm:hidden my-8 subtle-divider"></div>
-  <div id="more-talks" class="mt-6 grid sm:grid-cols-3 gap-6 text-sm">
-  <a
-  href="https://drive.google.com/file/d/1IflTt-KYD1Wb9HyLfFBHmAqxqeIx_ni9/view?usp=sharing"
-  target="_blank" rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-4 shadow-card no-underline hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30 min-h-[8rem] flex flex-col justify-between"
-  aria-label="DualLevT at ICASSP 2023"
-  >
-  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wide text-gray-500">
-  <span class="mono">2023</span><span>·</span><span class="mono">ICASSP</span>
-  <span class="inline-flex items-center rounded-full border border-black/10 bg-black/5 px-1.5 py-[1px] text-[9px] leading-4 normal-case">海报</span>
   </div>
-  <div class="mt-0.5 font-semibold leading-tight text-gray-900 clamp-2">Dual-LevT</div>
-  <div class="mt-1 text-[11px] text-gray-500">希腊罗得岛</div>
-  </a>
-  <a
-  href="https://docs.google.com/presentation/d/1NOSPeVTzzrIupmpBeRmCg7yPhLmlkYuNuRQW8MZir7s/edit?usp=sharing"
-  target="_blank" rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-4 shadow-card no-underline hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30 min-h-[8rem] flex flex-col justify-between"
-  aria-label="Invited Talk at SAS: Large Models"
-  >
-  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wide text-gray-500">
-  <span class="mono">2023</span><span>·</span><span class="mono">线上</span>
-  <span class="inline-flex items-center rounded-full border border-black/10 bg-black/5 px-1.5 py-[1px] text-[9px] leading-4 normal-case">报告</span>
-  </div>
-  <div class="mt-0.5 font-semibold leading-tight text-gray-900 clamp-2">The Era of Large Models</div>
-  <div class="mt-1 text-[11px] text-gray-500">SAS 公司</div>
-  </a>
-  <a
-  href="https://docs.google.com/presentation/d/1Lf5yCA881qYJgmSGiLYXZRqfGE3gWz_uj9n4O_AbaY8/edit?usp=sharing"
-  target="_blank" rel="noopener"
-  class="card block rounded-2xl border border-black/5 glass p-4 shadow-card no-underline hover:border-accent/40 focus:outline-none focus:ring-2 focus:ring-accent/30 min-h-[8rem] flex flex-col justify-between"
-  aria-label="Invited Talk at SAS: Dual Levenshtein Transformer"
-  >
-  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wide text-gray-500">
-  <span class="mono">2022</span><span>·</span><span class="mono">线上</span>
-  <span class="inline-flex items-center rounded-full border border-black/10 bg-black/5 px-1.5 py-[1px] text-[9px] leading-4 normal-case">报告</span>
-  </div>
-  <div class="mt-0.5 font-semibold leading-tight text-gray-900 clamp-2">Dual Levenshtein Transformer</div>
-  <div class="mt-1 text-[11px] text-gray-500">SAS 公司</div>
-  </a>
-  </div>
-  </div>
+  </section>
 
+  <section id="contact" class="section">
+  <div class="wrap">
+  <div class="card contact">
+  <div>
+  <h2 class="section-title">联系我</h2>
+  <p>欢迎来信交流合作、讨论研究，或进一步了解我的工作。</p>
+  </div>
+  <dl class="contact-list">
+  <div><dt>邮箱</dt><dd><a href="mailto:kangjie.zheng@gmail.com">kangjie.zheng@gmail.com</a></dd></div>
+  <div><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?hl=en&user=n8kbAwQAAAAJ" target="_blank" rel="noopener">学术主页链接</a></dd></div>
+  <div><dt>GitHub</dt><dd><a href="https://github.com/zhengkangjie" target="_blank" rel="noopener">@zhengkangjie</a></dd></div>
+  </dl>
   </div>
   </div>
   </section>
-  <section id="contact" class="py-20 bg-gray-50">
-  <div class="mx-auto max-w-6xl px-6">
-  <div class="rounded-2xl border border-black/5 glass p-8 shadow-card">
-  <h2 class="text-2xl font-bold tracking-tight text-gray-900">联系我</h2>
-  <p class="mt-2 text-gray-600">欢迎来信交流合作、讨论研究，或进一步了解我的工作。</p>
-  <div class="mt-6 grid md:grid-cols-3 gap-6 text-sm">
-  <div>
-  <div class="text-gray-500">邮箱</div>
-  <a class="hover:text-accent" href="mailto:kangjie.zheng@gmail.com">kangjie.zheng@gmail.com</a>
-  </div>
-  <div>
-  <div class="text-gray-500">Google Scholar</div>
-  <a class="hover:text-accent" href="https://scholar.google.com/citations?hl=en&user=n8kbAwQAAAAJ" target="_blank" rel="noopener">学术主页链接</a>
-  </div>
-  <div>
-  <div class="text-gray-500">GitHub</div>
-  <a class="hover:text-accent" href="https://github.com/zhengkangjie" target="_blank" rel="noopener">@zhengkangjie</a>
-  </div>
-  </div>
-  </div>
-  <footer class="mt-10 text-xs text-gray-500">
-  © <span id="year"></span> 郑康杰 · 基于 GitHub Pages 构建
+  </main>
+
+  <footer class="site-footer">
+  <div class="wrap">© <span id="year"></span> 郑康杰 · 基于 GitHub Pages 构建</div>
   </footer>
-  </div>
-  </section>
 
   <dialog id="muss-dialog" class="paper-dialog" aria-labelledby="muss-dialog-title" aria-describedby="muss-dialog-meta">
   <div class="dialog-topline"><span>摘要</span><button class="dialog-close" type="button" data-close-dialog aria-label="关闭摘要" autofocus>×</button></div>
