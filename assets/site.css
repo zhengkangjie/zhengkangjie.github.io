@@ -273,10 +273,11 @@ html.dark .abstract-original summary{color:#93c5fd}
   .section+.section{padding-top:0}
   .section+.section>.wrap::before{margin-bottom:2.5rem}
   .section.hero{padding:2rem 0 2.5rem}
-  .hero-inner{grid-template-columns:minmax(0,1fr);gap:1.5rem}
-  .portrait{order:-1;width:136px;height:136px;border-width:4px}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:1.5rem;text-align:center}
+  .portrait{order:-1;justify-self:center;width:136px;height:136px;border-width:4px}
+  .roles li,.hero-links{justify-content:center}
   .hero h1{font-size:2.4rem}
-  .lead{font-size:1rem}
+  .lead{margin-inline:auto;font-size:1rem;text-wrap:balance}
   .grid-2,.contrib-grid,.contact{grid-template-columns:minmax(0,1fr)}
   .card{padding:1.25rem}
   .contact{padding:1.5rem}
